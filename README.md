@@ -2,40 +2,46 @@
 
 ## 1. Project Overview
 
-The **Python Job Listings Scraper** is a Python-based data collection and analysis project that extracts job listing information from a website, stores the collected data in a CSV file, and performs basic data analysis and visualization.
+The **Python Job Listings Scraper** is a Python-based web scraping and data analytics project. It extracts job listing information from a website, stores the collected data in a CSV file, and performs data analysis and visualization.
 
-The project uses **Requests and BeautifulSoup** for web scraping, **Pandas** for data analysis, and **Matplotlib** for creating visualizations.
+The project uses Requests and BeautifulSoup for web scraping, Pandas for data analysis, and Matplotlib for creating visualizations.
 
 The collected information includes job titles, company names, locations, and individual job listing URLs.
 
-## 2. Project Objectives
+## 2. Project URL
 
-- To automate the collection of job listing information using web scraping.
-- To extract relevant job details from a website.
-- To store scraped information in CSV format.
-- To analyze job listings using Pandas.
-- To identify frequently appearing job titles, companies, and locations.
-- To represent analysis results using charts and graphs.
+This project is based on the Python Job Listings Scraper challenge from roadmap.sh.
 
-## 3. Technologies Used
+https://roadmap.sh/projects/job-listings-scraper
+
+## 3. Project Objectives
+
+- Automate the collection of job listing information using web scraping.
+- Extract relevant job details from a website.
+- Store scraped information in CSV format.
+- Analyze job listings using Pandas.
+- Identify frequently appearing job titles, companies, and locations.
+- Represent analysis results using charts and graphs.
+
+## 4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | Python | Programming language |
 | Requests | Fetching webpage content |
 | BeautifulSoup | Extracting information from HTML |
-| Pandas | Data cleaning and analysis |
+| Pandas | Data analysis |
 | Matplotlib | Data visualization |
-| CSV | Storing scraped job data |
+| CSV | Storing scraped data |
 | VS Code | Development environment |
 
-## 4. Data Source
+## 5. Data Source
 
 **Website:** https://realpython.github.io/fake-jobs/
 
-This project uses the Real Python Fake Jobs website, which provides sample job listings for learning and practicing web scraping.
+This website provides sample job listings for practicing web scraping.
 
-## 5. Features
+## 6. Project Features
 
 - Automated extraction of job listings.
 - Collection of job titles, company names, locations, and job URLs.
@@ -48,7 +54,7 @@ This project uses the Real Python Fake Jobs website, which provides sample job l
 - Generating horizontal bar charts using Matplotlib.
 - Saving visualizations as PNG images.
 
-## 6. Project Structure
+## 7. Project Structure
 
 ```text
 Python Job Listings Scraper/
@@ -63,7 +69,7 @@ Python Job Listings Scraper/
 └── README.md
 ```
 
-## 7. Installation and Setup
+## 8. Installation and Setup
 
 ### Step 1: Install Python
 
@@ -79,23 +85,20 @@ python -m pip install requests beautifulsoup4 pandas matplotlib
 
 ### Step 3: Run the Web Scraper
 
-Execute the following command:
-
 ```bash
 python scapper.py
 ```
 
-This extracts job information from the website and saves it into `jobs.csv`.
+This extracts job information and saves it into `jobs.csv`.
 
 ### Step 4: Perform Data Analysis
-
-Run:
 
 ```bash
 python analysis.py
 ```
 
 This analyzes the collected job listings and displays:
+
 - Total number of job listings.
 - Top 10 job titles.
 - Top 10 companies.
@@ -106,15 +109,13 @@ This analyzes the collected job listings and displays:
 
 ### Step 5: Generate Visualizations
 
-Run:
-
 ```bash
 python visualization.py
 ```
 
 This generates three horizontal bar charts and saves them as PNG images.
 
-## 8. Dataset Description
+## 9. Dataset Description
 
 The collected dataset contains 100 job listings and four columns.
 
@@ -132,25 +133,23 @@ The collected dataset contains 100 job listings and four columns.
 - Unique job titles: 92
 - Missing values: 0
 
-## 9. Data Visualizations
+## 10. Data Visualizations
 
-The project generates the following visualizations:
-
-**1. Top 10 Job Titles**
+### 1. Top 10 Job Titles
 
 Displays the most frequently appearing job titles in the dataset.
 
-**2. Top 10 Companies by Job Listings**
+### 2. Top 10 Companies by Job Listings
 
 Shows the companies with the highest number of job listings.
 
-**3. Top 10 Job Locations**
+### 3. Top 10 Job Locations
 
 Displays the locations with the highest number of job listings.
 
 All three visualizations are saved as PNG images.
 
-## 10. Learning Outcomes
+## 11. Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -162,7 +161,7 @@ Through this project, I gained practical experience in:
 - Data visualization using Matplotlib.
 - Understanding and interpreting data analysis results.
 
-## 11. Future Enhancements
+## 12. Future Enhancements
 
 - Add more job listing websites as data sources.
 - Extract additional job details such as job descriptions and employment types.
@@ -170,7 +169,7 @@ Through this project, I gained practical experience in:
 - Add interactive dashboards using Power BI or Streamlit.
 - Enable job title and location-based filtering.
 
-## 12. Conclusion
+## 13. Conclusion
 
 The Python Job Listings Scraper demonstrates how web scraping can be combined with data analysis and visualization to collect, process, and understand job listing information.
 
